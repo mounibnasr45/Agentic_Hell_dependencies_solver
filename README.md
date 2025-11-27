@@ -572,12 +572,6 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ---
 
-## 📞 Contact
-
-- **GitHub Issues**: [Report bugs](https://github.com/yourusername/csp-dependency-resolver/issues)
-- **Email**: your.email@example.com
-- **Documentation**: [Full Docs](https://github.com/yourusername/csp-dependency-resolver/tree/main/docs)
-
 ---
 
 ## 🗺️ Roadmap
